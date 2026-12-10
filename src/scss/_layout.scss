@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+
+  font-family: "nds";
+  font-size: 25px;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+.contenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 2rem;
+  box-sizing: border-box;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.decouverte {
+  pointer-events: auto;
+  padding: 30px 60px;
+  position: fixed;
+  display: flex;
+  justify-self: center;
+  z-index: 2;
+  bottom: 2rem;
+
+  align-self: center;
+  background-color: rgb(255, 255, 255);
+  border: solid 8px black;
+}
+
+.hero {
+  height: 100vh;
+  background-image: url("/src/assets/menu-grid-small.jpg");
+}
+
+#suite {
+  position: relative;
+  z-index: 2;
+}
+// #suite section {
+//   display: flex;
+//   flex-direction: column;
+//   justify-content: center;
+//   // padding: 0 10%;
+// }

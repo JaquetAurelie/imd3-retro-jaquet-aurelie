@@ -1,0 +1,126 @@
+@font-face {
+  font-family: nds;
+  src: url("NDS12.9455df28.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+}
+
+img, video {
+  display: block;
+}
+
+body {
+  margin: 0;
+  font-family: nds;
+  font-size: 25px;
+}
+
+canvas {
+  z-index: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.contenu {
+  box-sizing: border-box;
+  z-index: 4;
+  pointer-events: none;
+  width: 100%;
+  padding: 2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.decouverte {
+  pointer-events: auto;
+  z-index: 2;
+  background-color: #fff;
+  border: 8px solid #000;
+  place-self: center;
+  padding: 30px 60px;
+  display: flex;
+  position: fixed;
+  bottom: 2rem;
+}
+
+.hero {
+  background-image: url("menu-grid-small.df849d36.jpg");
+  height: 100vh;
+}
+
+#suite {
+  z-index: 2;
+  position: relative;
+}
+
+.info-production {
+  flex-direction: column;
+  justify-content: space-between;
+  width: 40vw;
+  height: 80vh;
+  margin: 50vh 0 0;
+  display: flex;
+}
+
+#section2 {
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  display: flex;
+}
+
+.le-savais-tu {
+  background-color: #fff;
+  border: 8px solid #000;
+  flex-direction: column;
+  gap: 40px;
+  width: 30vw;
+  padding: 40px 50px;
+  display: flex;
+}
+
+#section3 {
+  flex-direction: column;
+  align-items: end;
+  gap: 40px;
+  padding: 800px 0;
+  display: flex;
+}
+
+.fonctionnalites-physiques {
+  flex-direction: column;
+  gap: 70vh;
+  width: 45vw;
+  margin: 120px;
+  display: flex;
+}
+
+#section4 {
+  flex-direction: column;
+  justify-content: space-between;
+  height: 80vh;
+  display: flex;
+}
+
+#section4 .port-nds {
+  align-self: end;
+  display: flex;
+}
+
+#section5, #section6 {
+  height: 100vh;
+}
+/*# sourceMappingURL=index.b10d73a7.css.map */
